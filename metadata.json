@@ -1,0 +1,7 @@
+{
+  "name": "WeatherML Gemini",
+  "description": "An advanced application that predicts weather conditions (sunny or rainy) using Google's Gemini AI, based on temperature, humidity, and wind speed. Features real-time weather data lookup by city or geolocation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
